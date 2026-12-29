@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="header_bg">#FF1B2735</color>
+    <color name="window_bg">#FFF6F7F9</color>
+    <color name="terminal_bg">#FF07110B</color>
+    <color name="terminal_text">#FF39E27A</color>
+    <color name="label">#FF6B7480</color>
+    <color name="colorPrimary">#FF1B2735</color>
+    <color name="colorPrimaryDark">#FF121B25</color>
+    <color name="colorAccent">#FF2E7D5B</color>
+</resources>

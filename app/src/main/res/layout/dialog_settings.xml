@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="4dp">
+
+        <TextView style="@style/SettingLabel" android:text="@string/set_data_bits" />
+
+        <Spinner
+            android:id="@+id/spDataBits"
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <TextView style="@style/SettingLabel" android:text="@string/set_parity" />
+
+        <Spinner
+            android:id="@+id/spParity"
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <TextView style="@style/SettingLabel" android:text="@string/set_stop_bits" />
+
+        <Spinner
+            android:id="@+id/spStopBits"
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <TextView style="@style/SettingLabel" android:text="@string/set_flow" />
+
+        <Spinner
+            android:id="@+id/spFlow"
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <TextView style="@style/SettingLabel" android:text="@string/set_backspace" />
+
+        <Spinner
+            android:id="@+id/spBackspace"
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <TextView style="@style/SettingLabel" android:text="@string/set_block_size" />
+
+        <Spinner
+            android:id="@+id/spBlockSize"
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <TextView style="@style/SettingLabel" android:text="@string/set_eol" />
+
+        <Spinner
+            android:id="@+id/spEol"
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <CheckBox
+            android:id="@+id/cbLocalEcho"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/set_local_echo"
+            android:textSize="14sp" />
+
+        <CheckBox
+            android:id="@+id/cbAutoScroll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_auto_scroll"
+            android:textSize="14sp" />
+
+        <CheckBox
+            android:id="@+id/cbHexSend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_hex_send"
+            android:textSize="14sp" />
+
+        <CheckBox
+            android:id="@+id/cbDtr"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_dtr"
+            android:textSize="14sp" />
+
+        <CheckBox
+            android:id="@+id/cbRts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_rts"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">安卓串口调试助手</string>
+    <string name="menu">更多</string>
+    <string name="refresh">刷新端口</string>
+    <string name="port">端口</string>
+    <string name="baud">波特率</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开</string>
+    <string name="state_idle">未连接</string>
+    <string name="state_connected">已连接</string>
+    <string name="state_connecting">连接中…</string>
+    <string name="hint_ready">插好 USB-OTG 与串口模块 → 点 ↻ 刷新端口 → 选择设备 → 连接。文件传输在右上角菜单中选择 XMODEM / YMODEM 收发。</string>
+    <string name="hint_connected">已连接 %1$s，%2$d 8N1</string>
+    <string name="hint_input">输入命令，回车发送…</string>
+    <string name="send">发送</string>
+    <string name="ctrl_c">Ctrl+C</string>
+    <string name="clear">清屏</string>
+
+    <string name="set_data_bits">数据位</string>
+    <string name="set_parity">校验位</string>
+    <string name="set_stop_bits">停止位</string>
+    <string name="set_flow">流控</string>
+    <string name="set_backspace">退格键发送</string>
+    <string name="set_block_size">文件传输包长（发送用，接收自动适应 128/1024）</string>
+    <string name="set_eol">发送行尾（EOL）</string>
+    <string name="set_local_echo">本地回显（输入内容同时显示在终端）</string>
+    <string name="set_auto_scroll">自动滚动到底部</string>
+    <string name="set_hex_send">HEX 发送模式（如 01 03 00 0A）</string>
+    <string name="set_dtr">打开 DTR</string>
+    <string name="set_rts">打开 RTS</string>
+
+    <string name="menu_settings">参数设置</string>
+    <string name="menu_connect">连接 / 断开</string>
+    <string name="menu_clear">清屏</string>
+    <string name="menu_stop">停止文件传输</string>
+    <string name="menu_export_log">导出终端日志</string>
+    <string name="menu_xmodem_send">XMODEM 发送文件</string>
+    <string name="menu_xmodem_recv">XMODEM 接收文件</string>
+    <string name="menu_ymodem_send">YMODEM 发送文件</string>
+    <string name="menu_ymodem_recv">YMODEM 接收文件</string>
+    <string name="menu_quick_cmd">快捷命令管理</string>
+    <string name="menu_ctrl_c">发送 Ctrl+C</string>
+    <string name="menu_about">关于</string>
+
+    <string name="qc_add">＋</string>
+    <string name="qc_hint_empty">点“＋”添加快捷命令</string>
+    <string name="qc_label_title">显示名称（可选）</string>
+    <string name="qc_command_title">命令内容</string>
+    <string name="qc_title_edit">编辑快捷命令</string>
+    <string name="qc_title_add">新增快捷命令</string>
+    <string name="qc_delete">删除</string>
+    <string name="qc_command_empty">命令内容不能为空</string>
+
+    <string name="dlg_ok">确定</string>
+    <string name="dlg_cancel">取消</string>
+    <string name="dlg_settings_title">串口参数</string>
+
+    <string name="msg_not_connected">请先连接串口</string>
+    <string name="msg_no_device">未发现设备，点右侧 ↻ 刷新</string>
+    <string name="msg_permission_denied">USB 权限被拒绝</string>
+    <string name="msg_connecting">正在打开 %1$s …</string>
+    <string name="msg_connected">已连接 %1$s</string>
+    <string name="msg_connect_fail">连接失败：%1$s</string>
+    <string name="msg_disconnected">已断开</string>
+    <string name="msg_transfer_running">正在传输文件，请先停止或等待完成</string>
+    <string name="msg_need_stop">传输进行中，无法发送数据</string>
+    <string name="msg_recv_dir">接收目录：%1$s</string>
+    <string name="msg_recv_wait">等待对端发送文件…</string>
+    <string name="msg_cancelled">传输已取消</string>
+    <string name="msg_export_ok">日志已保存：%1$s</string>
+    <string name="msg_nothing_to_export">终端暂无内容</string>
+    <string name="msg_copy">已复制到剪贴板</string>
+    <string name="msg_share">分享文件</string>
+    <string name="msg_done">完成</string>
+    <string name="msg_share_fail">无法分享文件</string>
+
+    <string name="about_text">安卓串口调试助手 1.3\n\n· USB 转串口：CH340/CH341/CH343/CH9102、CP210x、FTDI、PL2303、CDC-ACM，未识别芯片自动尝试\n· 蓝牙 SPP 串口\n· 命令行内嵌终端底部，输入行右侧即为发送按钮，回车发送；命令回显进终端历史\n· 主界面仅保留终端、命令行与快捷命令；端口/波特率在右上角“连接/断开”弹窗内选择，行尾（EOL）在参数设置中选择，Ctrl+C、清屏、文件传输在右上角菜单\n· 日志导出：系统保存对话框自选保存路径与文件名，默认按年月日时分秒命名\n· 文件传输：XMODEM-CRC / YMODEM，发送包长可选 128 或 1024 字节（同 SecureCRT），接收自动适应\n\n用法：右上角“连接/断开” → 刷新端口 → 选设备与波特率 → 连接。文件传输在右上角菜单选择 XMODEM / YMODEM 收发；发送前请先在对端进入接收/发送命令（如 rx/rz 或 uboot loady）。</string>
+</resources>
